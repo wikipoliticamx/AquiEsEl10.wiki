@@ -1,31 +1,34 @@
 Hola. Aquí vamos a ir trabajando los textos que irán en el subreddit.
 
 #BARRA LATERAL  
+##Botones
+Haz una propuesta  
+Comparte una noticia  
+Cuéntanos de tu distrito  
+Informa sobre las elecciones  
+Haz una sugerencia  
+
+
 ##Mensaje de bienvenida   
 Hola, este es el espacio para encontrarnos, compartir ideas para proponer y discutir sobre nuestro Distrito 10. 
 
 
-##Gentilicio de las personas que usen el reddit: habitantes  
+##Gentilicio de las personas que usen el reddit  
+habitantes  
 
 
 ##Reglas:  
 
-Civilidad
+Sé excelente con los demás.
+HOVER: Cuando te comunicas en internet todo lo que ves es una pantalla de ordenador. Acuérdate que al otro lado hay personas. Cuando estés escribiendo preguntate a ti mismo ¿le diría yo esto mismo a alguien a la cara?
 
-Uso de lenguaje. Por favor no digan groserías
+Sólo contenido del Distrito 10 
+HOVER: AquíEsEl10 es una plataforma pensada que busca reforzar identidad sobre el espacio que habitamos. Para lograrlo, por. Lo local es lo más chido
 
-Tono constructivo. Utiliza las rúbricas para hacerlo más eficiente. 
-
-No repetir, repostear.
-
-Utiliza los tags para todos tus posts, si no existen….
-
-No se permite porno, violencia, 
-
-No comercio, venta.
-
-User flairs
-
+Tono constructivo. 
+HOVER:
+## Mesas de Trabajo
+Haz click para filtrar por tema.
 -
 #FORMULARIOS
 
