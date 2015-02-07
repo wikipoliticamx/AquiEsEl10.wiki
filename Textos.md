@@ -1,7 +1,7 @@
 Welcome to the AquiEsEl10 wiki!
 
 **BARRA LATERAL**  
-Mensaje de bienvenida 
+Mensaje de bienvenida   
 Hola, este es el espacio para encontrarnos, compartir ideas para proponer y discutir sobre nuestro Distrito 10. 
 
 
