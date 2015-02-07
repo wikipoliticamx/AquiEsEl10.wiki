@@ -84,7 +84,7 @@ DOWN Esto no es tan importante
 Flecha upvote verde, número se hace verde, downvote rojo, número se hace rojo.
 
 ###Cuando le picas up vote aparece Quiero esto para mi Distrito
-###Cuando le picas downvote 
+###Cuando le picas downvote No quiero esto para mi Distrito
 
 No quiero ver esto en mi Distrito
 
