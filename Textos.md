@@ -1,48 +1,15 @@
 Welcome to the AquiEsEl10 wiki!
 
-TEXTOS:
-Wiki
-Propósito/introducir de la plataforma
-Reglas
-Instructivo para postear
-Flairs categorías
-
-Flairs usuario
-Se asignarán 
-Our flaired users have detailed knowledge of their historical speciality and a proven record of excellent 
-contributions to /r/AskHistorians.
-APLICA para obtener un flair.
-
-wiki/Reglas
-
-wiki/UsuariosConFlair
-Usuarios con Flair
-Esta es una lista de todos los usuarios activos que tienen un flair. Por favor consulta las reglas de asignación de flairs (link) y si te quedan dudas, envía un mensaje a los moderadores (link).
-
-Movilidad
-/u/aleparrac 
-
-Pestañas
-
-
-Pilotos de cada thread, asignarlos y mandarlos a wikis.
-Nuestro Distrito
-Propuestas
-Noticias Distrito 10
-Elecciones
-Sugerencias para Aquí Es El 10
-
-
-
-Thread de bienvenida pinneado.
-
-
-
-Mensaje de bienvenida (barra lateral)
+**BARRA LATERAL**
+Mensaje de bienvenida 
 Hola, este es el espacio para encontrarnos, compartir ideas para proponer y discutir sobre nuestro Distrito 10. 
 
 
-Redactar reglamento corto.
+Gentilicio de las personas que usen el reddit: habitantes
+
+Reglas:
+
+
 Uso de lenguaje. Por favor no digan groserías
 
 Tono constructivo. Utiliza las rúbricas para hacerlo más eficiente. 
@@ -57,7 +24,7 @@ No comercio, venta.
 
 User flairs
 
-
+**FORMULARIOS**
 
 
 Formulario para Haz una Propuesta
