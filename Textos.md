@@ -1,4 +1,4 @@
-Welcome to the AquiEsEl10 wiki!
+Hola. Aquí vamos a ir trabajando los textos que irán en el subreddit.
 
 #BARRA LATERAL  
 ##Mensaje de bienvenida   
@@ -10,6 +10,7 @@ Hola, este es el espacio para encontrarnos, compartir ideas para proponer y disc
 
 ##Reglas:  
 
+Civilidad
 
 Uso de lenguaje. Por favor no digan groserías
 
