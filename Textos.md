@@ -5,9 +5,10 @@ _Mensaje de bienvenida_
 Hola, este es el espacio para encontrarnos, compartir ideas para proponer y discutir sobre nuestro Distrito 10. 
 
 
-Gentilicio de las personas que usen el reddit: habitantes
+_Gentilicio de las personas que usen el reddit_: habitantes  
 
-Reglas:
+
+Reglas:  
 
 
 Uso de lenguaje. Por favor no digan groserías
@@ -27,21 +28,17 @@ User flairs
 **FORMULARIOS**
 
 
-Formulario para Haz una Propuesta
-Describe en tres líneas la problemática que quisieras abordar.
-**Problemática**
-**-**
-**-**
-**-**
+_Formulario para Haz una Propuesta_  
+**Problemática**  
+-  
 
-Menciona las consecuencias posibles que visualizas de no atenderse esta problemática.
-**Consecuencias**
+**Consecuencias**  
+-  
 
-Comparte/aporta tres propuestas de solución por donde crees que se podría comenzar a resolverse.
-**Propuestas**
-**1.**
-**2.**
-**3.**
+**Propuestas**  
+**1.**  
+**2.**  
+**3.**  
 
 **Comparte ligas a materiales, documentos o artículos que ilustren o complementen el tema**
  **Referencias**
