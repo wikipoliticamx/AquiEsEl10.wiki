@@ -72,6 +72,6 @@ DOWN Esto no es tan importante
 ###Flechas UP/DOWN VOTE
 Flecha upvote verde, número se hace verda, downvote rojo, número se hace rojo.
 
-###
+###Cuando le picas 
 
 
