@@ -25,15 +25,16 @@ No comercio, venta.
 
 User flairs
 
+-
 **FORMULARIOS**
 
 
 _Formulario para Haz una Propuesta_  
 **Problemática**  
--  
+
 
 **Consecuencias**  
--  
+
 
 **Propuestas**  
 **1.**  
