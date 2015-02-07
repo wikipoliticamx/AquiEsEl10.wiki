@@ -11,6 +11,7 @@ Haz una sugerencia
 
 ##Mensaje de bienvenida   
 Hola, este es el espacio para encontrarnos, compartir ideas para proponer y discutir sobre nuestro Distrito 10. 
+La idea es generar un comunidad donde se puedan crear nuevos lazos entre personas del D10, en una dinámica que refuerce nuestra identidad sobre el espacio que habitamos.
 
 
 ##Gentilicio de las personas que usen el reddit  
