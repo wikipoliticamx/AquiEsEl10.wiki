@@ -35,31 +35,38 @@ Haz click para filtrar por tema.
 
 
 ##Formulario para Haz una Propuesta_  
-**Problemática**  
+* **Problemática**  
 
 
-**Consecuencias**  
+* **Consecuencias**  
 
 
-**Propuestas**  
+* **Propuestas**  
 **1.**  
 **2.**  
 **3.**  
 
-**Comparte ligas a materiales, documentos o artículos que ilustren o complementen el tema**
- **Referencias**
+
+* **Referencias**
 
 
 ##Formulario para Comparte una Noticia 
 
 **Descripción o fragmento**
 
-**Fuente**
+**Liga de la noticia**
 
 
-##Formulario para Cuéntanos de tu distrito
+##Formulario para Cuéntanos de tu distrito  
+**En mi distrito:**  
+
+**Fuente**  
+
+##Formulario para Informa sobre las elecciones  
 ****
 
+##Formulario para Haz una sugerencia
+**Quiero hacer una sugerencia **
 
 #OTROS DETALLES
 ##Disclaimer para comment box
