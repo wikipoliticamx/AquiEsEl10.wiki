@@ -6,7 +6,22 @@ Propósito/introducir de la plataforma
 Reglas
 Instructivo para postear
 Flairs categorías
+
 Flairs usuario
+Se asignarán 
+Our flaired users have detailed knowledge of their historical speciality and a proven record of excellent 
+contributions to /r/AskHistorians.
+APLICA para obtener un flair.
+
+wiki/Reglas
+
+wiki/UsuariosConFlair
+Usuarios con Flair
+Esta es una lista de todos los usuarios activos que tienen un flair. Por favor consulta las reglas de asignación de flairs (link) y si te quedan dudas, envía un mensaje a los moderadores (link).
+
+Movilidad
+/u/aleparrac 
+
 Pestañas
 
 
@@ -115,7 +130,7 @@ Uso de Suelo
 Movilidad
 Espacios Públicos
 Bienes Públicos
-Corrupción y Transparencia
+Transparencia
 
 Mockup:
 https://moqups.com/wikipoliticamx/Btdy4CHx/p:a75808438
