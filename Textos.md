@@ -10,8 +10,8 @@ Haz una sugerencia
 
 
 ##Mensaje de bienvenida   
-Hola, este es un espacio para encontrarnos, compartir noticias, datos, experiencias e ideas para proponer y discutir sobre lo que sucede en nuestro Distrito 10. 
-El objetivo es generar una red y empoderar a la ciudadanía, donde se puedan crear nuevos lazos entre personas que vivimos en el mismo territorio, el distrito 10. Busca reforzar nuestra identidad sobre el espacio que habitamos, creemos que la manera más productiva de hacerlo es de forma colaborativa e informada. La identidad comienza en lo local, uno se identifica con aquello que quiere, con aquello que ve y utiliza a diario.
+Hola, este es un espacio para encontrarnos, compartir ideas para proponer y discutir sobre lo que sucede en nuestro Distrito 10. 
+El objetivo es generar un comunidad donde se puedan crear nuevos lazos entre personas que vivimos en el mismo territorio, el distrito 10, en una dinámica que refuerce nuestra identidad sobre el espacio que habitamos.
 
 
 ##Gentilicio de las personas que usen el reddit  
@@ -21,17 +21,18 @@ Ocupantes
 ##Reglas:  
 
 Sé excelente con los demás.
-HOVER: Cuando te comunicas en internet todo lo que ves es una pantalla de ordenador. Acuérdate que al otro lado hay personas. Cuando estés escribiendo pregúntate a ti mismo ¿le diría yo esto mismo a alguien a la cara?
+HOVER: Cuando participes siempre pregúntate: ¿le diría esto a alguien en persona?
 
 Sólo contenido del Distrito 10 
-HOVER: AquíEsEl10 es una plataforma que busca reforzar la identidad del espacio que habitamos. Para lograrlo es necesario conocer lo que está pasando en nuestro entorno más cercano. Enfocarnos en lo local nos ayudará a entender con mayor precisión el tejido social, identificar a los actores, los mecanismos de interacción y regulación, tendiendo más claras las problemáticas, permitiéndonos hacer propuestas de soluciones coherentes y útiles. La identidad comienza en lo local, uno se identifica con aquello que quiere, con aquello que ve y utiliza a diario.
+HOVER: AquíEsEl10 es una plataforma que busca reforzar identidad sobre el espacio que habitamos y construir para mejorarlo. Para obtener mejores resultados, procura que el contenido siempre gire alrededor de este espacio. 
 
-Tono constructivo. 
-HOVER:
+Utiliza siempre tono constructivo. 
+HOVER: Concentremos las energías en proponer y construir alternativas hacia el Distrito que queremos tener. 
+
 ## Mesas de Trabajo
 Seguridad
 HOVER:
-##Nos referimos a la propiedad de un territorio donde no se registran peligros, daños ni riesgos. (NO ME GUSTA)
+##Nos referimos a la propiedad de un territorio donde no se registran peligros, daños ni riesgos.
 Espacios públicos
 HOVER:
 ##Es aquí donde nos encontramos todas y todos al llevar a cabo nuestras actividades diarias. Hagamos de nuestro espacio público un espacio agradable.
