@@ -50,17 +50,17 @@ Haz click para filtrar por tema.
 * **Referencias**
 
 
-##Formulario para Comparte una Noticia 
-
+##Formulario para Comparte una Noticia   
+(por default son links)
 **Descripción o fragmento**
 
 **Liga de la noticia**
 
 
-##Formulario para Cuéntanos de tu distrito  
-**En mi distrito:**  
+##Formulario para Cuéntanos de tu distrito    
+**En mi distrito...** la gente es bien cool  
 
-**Fuente**  
+**Puedes saber m'as de esto aqui:**  
 
 ##Formulario para Informa sobre las elecciones  
 ****
