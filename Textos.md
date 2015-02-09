@@ -23,6 +23,7 @@ Sé excelente con los demás.
 HOVER: Cuando participes siempre pregúntate: ¿le diría esto a alguien en persona?
 
 Sólo contenido del Distrito 10 
+HOVER (Eli): Buscamos reforzar la identidad del espacio que habitamos. La identidad comienza en lo local, procura que el contenido siempre gire alrededor de este espacio.
 HOVER: AquíEsEl10 es una plataforma que busca reforzar identidad sobre el espacio que habitamos y construir para mejorarlo. Para obtener mejores resultados, procura que el contenido siempre gire alrededor de este espacio. 
 
 -Creo que esto va para la wiki   
