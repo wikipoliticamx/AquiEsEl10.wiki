@@ -43,7 +43,7 @@ HOVER:
 ##Es aquí donde nos encontramos todas y todos al llevar a cabo nuestras actividades diarias. Hagamos de nuestro espacio público un espacio agradable.
 Movilidad
 HOVER:
-##Conjunto de desplazamientos en diferentes medios o sistemas de transporte: a pie, en transporte público, en bicicleta o en coche. Hagamos de la movilidad un tiempo útil y de disfrute. 
+##Conjunto de desplazamientos en diferentes medios o sistemas de transporte: a pie, en silla de ruedas, con muletas, con andadera, en transporte público, en bicicleta o en coche.
 Bienes públicos
 HOVER:
 ##Todo el equipamiento con el que cuenta o carece nuestro territorio: hospitales, escuelas, bibliotecas, iluminación, entre muchos otros. 
